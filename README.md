@@ -1,6 +1,6 @@
 # Bankovní účty: event sourcing v F#
 
-[![CI](https://github.com/neubauerlukas207-cell/fsharp-event-sourcing/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/fsharp-event-sourcing/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/fsharp-event-sourcing/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/fsharp-event-sourcing/actions/workflows/ci.yml)
 
 Bankovní účty postavené na **event sourcingu a CQRS** v F# (.NET 8). Stav účtu se neukládá, ale skládá z neměnných událostí. Převod mezi účty řídí **saga s kompenzací** a události leží v append-only **JSON lines** logu s optimistickou konkurencí. K tomu je malé HTTP API v Giraffe.
 
